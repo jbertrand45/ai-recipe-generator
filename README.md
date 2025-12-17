@@ -15,3 +15,14 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 # ai-recipe-generator
+
+## Amplify (Auth + Data)
+
+This app uses Amplify Gen 2. Before the UI Authenticator can sign up users, you need to deploy a sandbox backend and generate `amplify_outputs.json`:
+
+- `npm run sandbox` (requires AWS credentials; writes `amplify_outputs.json` to the project root)
+- `npm run dev`
+
+If Vite shows `optimized info should be defined`, reset the dependency optimizer cache:
+
+- `npm run dev:reset`

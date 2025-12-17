@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-airecipegenerator-dev-b8812-authRole",
+      "UnauthRoleArn": "arn:aws:iam::619322353860:role/amplify-airecipegenerator-dev-b8812-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::619322353860:role/amplify-airecipegenerator-dev-b8812-authRole",
+      "Region": "us-west-2",
+      "DeploymentBucketName": "amplify-airecipegenerator-dev-b8812-deployment",
+      "UnauthRoleName": "amplify-airecipegenerator-dev-b8812-unauthRole",
+      "StackName": "amplify-airecipegenerator-dev-b8812",
+      "StackId": "arn:aws:cloudformation:us-west-2:619322353860:stack/amplify-airecipegenerator-dev-b8812/fcd3ae60-db16-11f0-b736-02fff73b21e7",
+      "AmplifyAppId": "dvf475rjgxrbk"
+    },
+    "categories": {
+      "auth": {
+        "airecipegeneratorb215cde9": {}
+      }
+    }
+  }
+}
